@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Library Clone</title>
+  <link rel="stylesheet" href="web.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+<!-- TOP BLACK BAR -->
+<header class="top-bar">
+  <div class="container1">
+    <div class="logo">INTERNET ARCHIVE</div>
+    <div class="top-right">
+      <a href="#">Donate ❤️</a>
+      <span>English (en)</span>
+    </div>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav class="main-nav">
+  <div class="container1 nav-flex">
+    <div class="brand"><span class="open">OPEN</span> LIBRARY</div>
+    <div class="search-box">
+      <select><option>All</option></select>
+      <input type="text" placeholder="Search" id="search-input">
+      <button id="search-btn">🔍</button>
+    </div>
+    <div class="nav-actions">
+      <button class="signup">Sign Up</button>
+      <button class="menu">☰</button>
+    </div>
+  </div>
+</nav>
+<div class="everything">
+  <!-- WELCOME -->
+  <div class="welcomediv">
+  <section class="welcome container1">
+    <h2>Welcome to Open Library</h2>
+    <div class="welcome-cards">
+      <div class="card">
+        <h3>Read Free Library Books Online</h3>
+        <p>Millions of books available through Controlled Digital Lending</p>
+      </div>
+      <div class="card">
+       <h3>Set a Yearly Reading Goal</h3>
+        <p>Learn how to set a yearly reading goal and track what you read</p>
+      </div>
+    </div>
+  </section>
+  </div>
+  <!-- SECTIONS -->
+  <section class="book-section trending">
+      <h2>Trending Books</h2>
+    <div class="container">
+      
+      <div class="slider-wrapper">
+        <button class="slide-btn left">❮</button>
+        <div class="slider"></div>
+        <button class="slide-btn right">❯</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="book-section classic">
+      <h2>Classic Books</h2>
+    <div class="container">
+      
+      <div class="slider-wrapper">
+        <button class="slide-btn left">❮</button>
+        <div class="slider"></div>
+        <button class="slide-btn right">❯</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="book-section romance">
+      <h2>Romance</h2>
+    <div class="container">
+      
+      <div class="slider-wrapper">
+        <button class="slide-btn left">❮</button>
+        <div class="slider"></div>
+        <button class="slide-btn right">❯</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="book-section kids">
+    <h2>Kids</h2>
+    <div class="container">
+      
+      <div class="slider-wrapper">
+        <button class="slide-btn left">❮</button>
+        <div class="slider"></div>
+        <button class="slide-btn right">❯</button>
+      </div>
+    </div>
+     <section class="book-section metrics">
+    <h2>Around the Library <small>Here's what's happened over the last 28 days. More recent changes.</small></h2>
+    
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <canvas id="visitorsChart"></canvas>
+        <strong>15,252,034</strong>
+        <p>UNIQUE VISITORS</p>
+      </div>
+      <div class="metric-card">
+        <canvas id="membersChart"></canvas>
+        <strong>124,289</strong>
+        <p>NEW MEMBERS</p>
+      </div>
+      <div class="metric-card">
+        <canvas id="editsChart"></canvas>
+        <strong>3,422,468</strong>
+        <p>CATALOG EDITS</p>
+      </div>
+      <div class="metric-card">
+        <canvas id="listsChart"></canvas>
+        <strong>3,285</strong>
+        <p>LISTS CREATED</p>
+      </div>
+      <div class="metric-card full-width">
+        <canvas id="borrowedChart"></canvas>
+        <strong>270,756</strong>
+        <p>EBOOKS BORROWED</p>
+      </div>
+    </div>
+  </section>
+  
+    <footer class="openlibrary-footer">
+            <div class="footer-main-content">
+                <div class="footer-container">
+                    
+                    <div class="footer-links-grid">
+                        
+                        <div class="footer-main-column">
+                            <div class="footer-logo">Open Library</div>
+                            
+                            <div class="footer-category">
+                                <h3 class="category-title">Vision</h3>
+                                <ul class="footer-links">
+                                    <li><a href="#">Volunteer</a></li>
+                                    <li><a href="#">Partner With Us</a></li>
+                                    <li><a href="#">Careers</a></li>
+                                    <li><a href="#">Blog</a></li>
+                                    <li><a href="#">Terms of Service</a></li>
+                                    <li><a href="#">Donate</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="footer-category">
+                            <h3 class="category-title">Discover</h3>
+                            <ul class="footer-links">
+                                <li><a href="#">Home</a></li>
+                                <li><a href="#">Books</a></li>
+                                <li><a href="#">Authors</a></li>
+                                <li><a href="#">Subjects</a></li>
+                                <li><a href="#">Collections</a></li>
+                                <li><a href="#">Advanced Search</a></li>
+                                <li><a href="#" class="return-top-link">Return to Top</a></li>
+                            </ul>
+                        </div>
+                        
+                        
+                        <div class="footer-category">
+                            <h3 class="category-title">Develop</h3>
+                            <ul class="footer-links">
+                                <li><a href="#">Developer Center</a></li>
+                                <li><a href="#">API Documentation</a></li>
+                                <li><a href="#">Bulk Data Dumps</a></li>
+                                <li><a href="#">Writing Bots</a></li>
+                            </ul>
+                        </div>
+                        
+                        
+                        <div class="footer-category">
+                            <h3 class="category-title">Help</h3>
+                            <ul class="footer-links">
+                                <li><a href="#">Help Center</a></li>
+                                <li><a href="#">Contact Us</a></li>
+                                <li><a href="#">Suggesting Edits</a></li>
+                                <li><a href="#">Add a Book</a></li>
+                                <li><a href="#">Release Notes</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    
+                    <div class="footer-language-column">
+                        <div class="language-section">
+                            <h3 class="language-title">Change Website Language</h3>
+                            <div class="language-grid">
+                                <a href="#" class="language-option">العربية (ar)</a><br>
+                                <a href="#" class="language-option">Čeština (cs)</a><br>
+                                <a href="#" class="language-option">Deutsch (de)</a><br>
+                                <a href="#" class="language-option current-language">English (en)</a><br>
+                                <a href="#" class="language-option">Español (es)</a><br>
+                                <a href="#" class="language-option">Français (fr)</a><br>
+                                <a href="#" class="language-option">हिंदी (hi)</a><br>
+                                <a href="#" class="language-option">Hrvatski (hr)</a><br>
+                                <a href="#" class="language-option">Italiano (it)</a><br>
+                                <a href="#" class="language-option">Português (pt)</a><br>
+                                <a href="#" class="language-option">Română (ro)</a><br>
+                                <a href="#" class="language-option">Sardu (sc)</a><br>
+                                <a href="#" class="language-option">తెలుగు (te)</a><br>
+                                <a href="#" class="language-option">Українська (uk)</a><br>
+                                <a href="#" class="language-option">中文 (zh)</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="footer-bottom-section">
+                <div class="footer-container">
+                    <div class="footer-bottom-content">
+                        <div class="footer-bottom-links">
+                            <a href="#" class="donate-link">Donate</a>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom-section">
+                <div class="footer-container">
+                    <div class="footer-bottom-content">
+                        <div class="footer-initiative">
+                            <span class="ia-logo">🏛️</span> 
+                            Open Library is an initiative of the Internet Archive, a 501(c)(3) non-profit, building a digital library of Internet sites and other cultural artifacts in digital form. Other projects include the Wayback Machine, archive.org and archive-it.org
+                        </div>
+                        <div class="version-info">
+                            <button class="version-btn" onclick="copyVersion()">
+                                version 9f0cc79
+                        
+                            </button>
+                            <span class="copy-confirm" id="copyConfirm"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+ 
+  <script src="web.js"></script>
+</div>
+
+</body>
+</html>
